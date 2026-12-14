@@ -1,0 +1,47 @@
+# LetterSurvival Configuration (Paper 1.21.11 - Void Edition)
+
+# How long the letter spins before landing (in ticks, 20 ticks = 1 second)
+spin-duration-ticks: 40
+
+# How many ticks between each letter change during spinning
+spin-interval-ticks: 2
+
+# How many seconds blocks stay gone before being restored back (10s)
+restore-after-seconds: 10
+
+# Delay after blocks are restored before the next letter spin starts (300 = 5 minutes)
+delay-between-rounds-seconds: 300
+
+# Horizontal radius around each player to clear down to the void (10 = 10 blocks in each direction)
+horizontal-radius: 10
+
+# How many blocks above the player's feet to also clear non-matching blocks
+clear-height-above: 10
+
+# Remove bedrock too so players fall straight into the void
+remove-bedrock: true
+
+# How block names are matched against the chosen letter:
+#   STARTS_WITH -> Matches blocks whose material name starts with the letter (e.g. 'B' -> BONE_BLOCK)
+#   ANY_WORD    -> Matches blocks if ANY word in the name starts with the letter
+match-mode: STARTS_WITH
+
+# Search time (in seconds) based on how hard it is to find a block starting with that letter in Minecraft:
+difficulty-times:
+  easy: 10
+  medium: 20
+  hard: 30
+  extreme: 40
+
+# Letter difficulty tiers:
+letter-tiers:
+  easy: ["B", "C", "D", "G", "O", "S", "T", "W"]
+  medium: ["A", "F", "I", "L", "M", "P", "R"]
+  hard: ["E", "H", "J", "K", "N", "V", "Y"]
+  extreme: ["Q", "U", "X", "Z"]
+
+# Letters excluded from spinning (U and X have no standard survival blocks in Minecraft; remove them if you want all 26)
+exclude-letters: ["U", "X"]
+
+# Optional: restrict to specific world names (leave empty [] for all worlds)
+enabled-worlds: []
